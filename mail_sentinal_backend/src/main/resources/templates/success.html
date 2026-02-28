@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>Telegram Alerts Enabled</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+          box-sizing: border-box;
+          font-family: "Inter", system-ui, sans-serif;
+        }
+
+        body {
+          margin: 0;
+          background: #f8fafc;
+          height: 100vh;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+
+        .container {
+          background: #ffffff;
+          padding: 48px 52px;
+          border-radius: 16px;
+          width: 420px;
+          text-align: center;
+          box-shadow:
+            0 1px 2px rgba(0,0,0,0.04),
+            0 8px 24px rgba(0,0,0,0.06);
+          animation: enter 0.4s ease-out;
+        }
+
+        @keyframes enter {
+          from {
+            opacity: 0;
+            transform: translateY(12px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        .icon {
+          width: 64px;
+          height: 64px;
+          margin: 0 auto 24px;
+          border-radius: 50%;
+          background: #ecfeff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 32px;
+        }
+
+        h1 {
+          margin: 0 0 12px;
+          font-size: 22px;
+          font-weight: 600;
+          color: #0f172a;
+        }
+
+        p {
+          margin: 0 0 28px;
+          font-size: 15px;
+          color: #475569;
+          line-height: 1.6;
+        }
+
+        .button {
+          display: inline-block;
+          padding: 12px 22px;
+          border-radius: 8px;
+          background: #0f172a;
+          color: white;
+          text-decoration: none;
+          font-size: 14px;
+          font-weight: 600;
+          transition: all 0.15s ease;
+        }
+
+        .button:hover {
+          background: #1e293b;
+          transform: translateY(-1px);
+        }
+
+        .footer {
+          margin-top: 20px;
+          font-size: 12px;
+          color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="icon">✓</div>
+    <h1>Telegram Alerts Enabled</h1>
+    <p>
+        Your account has been securely connected.
+        You will now receive fraud notifications directly on Telegram.
+    </p>
+
+    <a th:href="${telegramLink}" target="_blank" class="button">
+        Open Telegram Bot
+    </a>
+
+    <div class="footer">
+        You can close this window safely.
+    </div>
+</div>
+
+</body>
+</html>
